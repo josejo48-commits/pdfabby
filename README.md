@@ -13,3 +13,12 @@ Visita: https://TU_USUARIO.github.io/pdfabby
 - 🖼️ Insertar imágenes
 - ↩ Deshacer cambios
 - ⬇ Descargar PDF editado
+
+## Video promocional
+El directorio `video/` contiene un proyecto [Remotion](https://www.remotion.dev) para crear videos promocionales de PDFabby.
+
+```console
+cd video
+npm i
+npm run dev
+```
